@@ -4,6 +4,7 @@ Bu bölümde, Swift programlama dilinde kullanılan Diziler (Arrays) yapısını
 
 ## 📚 İçindekiler
 
+- <a href="#kısa-örnek">Kısa örnek</a>
 - <a href="#turkce-kaynaklar">🇹🇷 Türkçe Kaynaklar</a>
   - <a href="#youtube">🎥 YouTube</a>
   - <a href="#medium">📝 Medium</a>
@@ -11,6 +12,34 @@ Bu bölümde, Swift programlama dilinde kullanılan Diziler (Arrays) yapısını
   - <a href="#mobilhanem">📱 Mobilhanem</a>
   - <a href="#gelecegi-yazanlar">🚀 Geleceği Yazanlar</a>
 
+
+## Kısa örnek
+
+Boş bir diziyle başlayalım. `append` dizinin sonuna bir eleman ekler, `count` ise dizide kaç eleman olduğunu verir.
+
+```swift
+var meyveler: [String] = []
+print(meyveler.count)
+print(meyveler.first ?? "Dizi boş")
+
+meyveler.append("Elma")
+meyveler.append("Armut")
+print(meyveler.count)
+print(meyveler.first ?? "Dizi boş")
+```
+
+Beklenen çıktı:
+
+```text
+0
+Dizi boş
+2
+Elma
+```
+
+Dizi boşken `meyveler[0]` geçerli bir elemana karşılık gelmez ve program durur. `first` ise dizi boşsa `nil` döndürür. Bu durumda `??` operatörü sayesinde ekrana “Dizi boş” yazılır. İki meyve ekledikten sonra aynı satır ilk meyvenin adını yazdırır.
+
+Daha fazla örnek için [Collection Types](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/collectiontypes/) bölümüne bakabilirsiniz.
 
 ## 🇹🇷 Türkçe Kaynaklar
 
